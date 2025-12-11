@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>제작 의도 & 사용법</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .grid-2{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .goal{border-left:4px solid var(--accent)}
+    .how{border-left:4px solid var(--ok)}
+    .step{background:#0b1326;border:1px solid var(--ring);border-radius:14px;padding:12px}
+    .num{display:inline-block;width:26px;height:26px;border-radius:50%;border:1px solid var(--ring);
+      text-align:center;line-height:26px;margin-right:6px;font-weight:800}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#0a1328;
+      border:1px solid var(--ring);border-radius:8px;padding:2px 6px}
+    .map{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+    .map a{display:block}
+    .note-box{background:linear-gradient(180deg,#0b1b35,#0a1426);border:1px solid #2b476f;border-radius:14px;padding:14px}
+    @media (max-width:980px){.grid-2,.map{grid-template-columns:1fr}}
+  </style>
+</head>
+<body data-page="participate">
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <strong class="brand">Info-Inclusion</strong>
+      <a href="index.html">페르소나&스토리</a>
+      <a href="challenges.html">노래</a>
+      <a href="barriers.html">보이스피싱 예방</a>
+      <a href="solutions.html">대응·대처</a>
+      <a href="resources.html">네컷 만화</a>
+      <a href="participate.html">제작 의도 & 사용법</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
+    <section class="card goal">
+      <span class="badge">Purpose</span>
+      <h1 class="h1">왜 이 사이트를 만들었나요?</h1>
+      <p class="lead">
+        디지털 환경에 익숙하지 않은 <b>정보 소외층</b>은 작은 글씨, 복잡한 인증, 모르는 용어 탓에
+        중요한 정보에서 멀어지기 쉽습니다. 그 중에서도 <b>보이스피싱</b>은
+        “기관 사칭 + 시간 압박 + 링크/앱 설치 + 금전 요구”라는 패턴으로
+        노년층과 초보 사용자에게 큰 피해를 줍니다.
+      </p>
+      <ul class="ul">
+        <li>실제 페르소나 <b>박순자(72)</b>의 경험을 바탕으로, <b>어떻게 속지 않고</b> <b>어떻게 대응·복구</b>할지 단계별로 정리했습니다.</li>
+        <li>복잡한 설명보다 <b>이야기·노래·만화·체크리스트</b>로 기억에 남게 설계했습니다.</li>
+        <li>학교/복지관/가정에서 <b>바로 열어 볼 수 있는 로컬 웹사이트</b> 형태로 제공하여 인터넷이 느려도 사용 가능하게 했습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="badge">Contents Map</span>
+      <h2 class="h1">무엇이 들어 있나요?</h2>
+      <div class="map">
+        <a class="card" href="index.html"><h3>1. 페르소나 & 스토리</h3><p>박순자님의 배경/고통점과 <code>story.png</code> 흐름도</p></a>
+        <a class="card" href="challenges.html"><h3>2. 노래</h3><p>사건 이후 만든 곡과 가사(전달력 강화)</p></a>
+        <a class="card" href="barriers.html"><h3>3. 예방 체크리스트</h3><p>의심 전화 인지·예방 수칙 + 포스터</p></a>
+        <a class="card" href="solutions.html"><h3>4. 대응·대처</h3><p>즉각대응 → 피해차단 → 복구 → 재발방지</p></a>
+        <a class="card" href="resources.html"><h3>5. 네컷 만화</h3><p>경험을 시각화하고 ‘앞으로의 다짐’ 정리</p></a>
+        <a class="card" href="participate.html"><h3>6. 제작 의도 & 사용법</h3><p>이 페이지</p></a>
+      </div>
+    </section>
+
+    <section class="card how">
+      <span class="badge">How to Use</span>
+      <h2 class="h1">사용법(교실·복지관·가정 공통)</h2>
+      <div class="grid-2">
+        <div class="step">
+          <h3><span class="num">1</span>바로 실행</h3>
+          <ul class="ul">
+            <li>VS Code에서 프로젝트 폴더를 열고 <b>index.html 더블클릭</b>.</li>
+            <li>오디오가 필요 없으면 인터넷 없이도 대부분 내용 사용 가능.</li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3><span class="num">2</span>이미지 교체</h3>
+          <ul class="ul">
+            <li>페르소나 사진: <code>assets/images/persona.jpg</code></li>
+            <li>스토리 다이어그램: <code>assets/images/story.png</code></li>
+            <li>보이스피싱 포스터: <code>assets/images/voicephishing_checklist.png</code></li>
+            <li>네컷 만화: <code>assets/images/comic-fourcut.webp</code></li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3><span class="num">3</span>접근성 팁</h3>
+          <ul class="ul">
+            <li>키보드만으로 탐색: <span class="kbd">Tab</span> / <span class="kbd">Shift+Tab</span></li>
+            <li>글자 확대: <span class="kbd">Ctrl</span> + <span class="kbd">+</span> / <span class="kbd">-</span></li>
+            <li>스크린리더 친화적 구조(제목/리스트/대체텍스트) 적용.</li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3><span class="num">4</span>인쇄/배포</h3>
+          <ul class="ul">
+            <li>3·4페이지는 인쇄 스타일 적용: <span class="kbd">Ctrl/Cmd + P</span></li>
+            <li>학급/관내 안내판: 3페이지 체크리스트를 A6 한 장으로 출력해 게시.</li>
+          </ul>
+        </div>
+        <div class="step">
+          <h3><span class="num">5</span>교육 진행 예시(25분)</h3>
+          <ol class="ul">
+            <li>만화(5분) → 공감 형성</li>
+            <li>체크리스트(7분) → 위험 신호 익히기</li>
+            <li>대응·대처(10분) → 스크립트 따라 말하기</li>
+            <li>마무리(3분) → 가족 비상연락망 저장</li>
+          </ol>
+        </div>
+        <div class="step">
+          <h3><span class="num">6</span>로컬 오디오 대체(선택)</h3>
+          <ul class="ul">
+            <li>인터넷 없이 노래 재생하려면 <code>assets/audio/song.mp3</code> 추가 후 2페이지의 <code>&lt;audio&gt;</code> 주석 해제.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Safety & Notice</span>
+      <h2 class="h1">중요 고지</h2>
+      <ul class="ul">
+        <li>의심 전화/문자 수신 시 <b>즉시 통화를 종료</b>하고 <b>112·1332·118</b>에 직접 확인하세요.</li>
+        <li>본 사이트는 교육·예방 목적의 예시를 제공하며, 실제 금융/수사 절차는 기관 안내를 따르세요.</li>
+        <li>이미 금전 피해가 발생했다면 신속히 <b>계좌 지급정지</b>와 <b>피해신고</b>를 진행하세요. (4페이지 참고)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="badge">FAQ</span>
+      <h2 class="h1">자주 묻는 질문</h2>
+      <details class="step"><summary><b>인터넷이 없어도 볼 수 있나요?</b></summary><p>네. 오디오/외부 링크를 제외하고 모든 정보는 로컬에서 동작합니다.</p></details>
+      <details class="step"><summary><b>폰에서 보기가 힘든데요?</b></summary><p>우상단 브라우저 메뉴에서 확대를 125–150%로 설정하거나, 단체 교육용이면 PC/빔프로젝터를 권장합니다.</p></details>
+      <details class="step"><summary><b>문구를 우리 지역에 맞게 바꿔도 되나요?</b></summary><p>가능합니다. HTML 파일을 직접 열어 문구/연락처를 수정해 배포하세요.</p></details>
+    </section>
+
+    <section class="card">
+      <span class="badge">Credits</span>
+      <h2 class="h1">제작 정보</h2>
+      <ul class="ul">
+        <li>기획/디자인/프론트엔드: Info-Inclusion (수업/프로젝트용)</li>
+        <li>콘텐츠: 3–5페이지 시나리오, 체크리스트, 대응 가이드는 교육 목적의 예시.</li>
+        <li>문의/피드백: HTML을 직접 수정해 학급/기관에 맞게 업데이트할 수 있습니다.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="container footer" role="contentinfo">
+    <p>© 2025 Info-Inclusion · 접근성 우선 디자인</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

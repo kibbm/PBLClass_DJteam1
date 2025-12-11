@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보이스피싱 예방 체크리스트</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .checklist{display:grid;gap:12px}
+    .checklist li{
+      list-style:none;background:#0b1326;border:1px solid var(--ring);
+      border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start
+    }
+    .check{
+      flex:0 0 22px;height:22px;border-radius:6px;border:1px solid #2d3f66;
+      display:inline-flex;align-items:center;justify-content:center;font-weight:800
+    }
+    .check:after{content:"✓"}
+    .warn{background:linear-gradient(180deg,#1a0f0f,#150c0c);border-color:#5a2a2a}
+    .do{border-left:4px solid var(--ok)}
+    .dont{border-left:4px solid var(--bad)}
+    .action-grid{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .num{display:inline-block;width:26px;height:26px;border-radius:50%;border:1px solid var(--ring);
+      text-align:center;line-height:26px;margin-right:6px;font-weight:700}
+    .hotline{display:flex;gap:10px;flex-wrap:wrap}
+    .hotline .tag{background:#0c1e3a}
+    .poster{border-radius:14px;border:1px solid var(--ring);overflow:hidden}
+    @media (max-width:900px){.action-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body data-page="barriers">
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <strong class="brand">Info-Inclusion</strong>
+      <a href="index.html">페르소나&스토리</a>
+      <a href="challenges.html">노래</a>
+      <a href="barriers.html">보이스피싱 예방</a>
+      <a href="solutions.html">대응·대처</a>
+      <a href="resources.html">네컷 만화</a>
+      <a href="participate.html">제작 의도 & 사용법</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
+    <section class="card">
+      <span class="badge">Incident</span>
+      <h1 class="h1">박순자(72)님의 보이스피싱 “아슬아슬한” 경험</h1>
+      <p class="lead">
+        병원 예약을 포기한 다음 날, “건강보험환급 안내”라는 전화를 받음.
+        상대는 앱 설치와 본인인증을 요구했으며, “지금 처리 안 하면 불이익”을 반복.
+        다행히 손주에게 배운 <strong>“전화 끊고 다시 확인하기”</strong> 원칙을 떠올려 피해를 막을 수 있었음.
+      </p>
+      <div class="grid cols-2" style="margin-top:10px">
+        <div class="card warn">
+          <h3>그때 느낀 위험 신호</h3>
+          <ul class="ul">
+            <li>정부/금융기관을 사칭하며 <b>앱 설치·원격</b> 요구</li>
+            <li><b>즉시 이체·환급</b> 등 시간 압박</li>
+            <li>링크 문자 발송 후 <b>클릭 유도</b></li>
+          </ul>
+        </div>
+        <figure class="poster">
+          <img src="assets/images/voicephishing_checklist.png" alt="전화로 금전을 요구, 출처 불명의 앱 설치 유도, 대출·카드값 상환 등 현금 요구, 개인정보·금융정보 요구라는 보이스피싱 의심 징후 체크리스트 이미지">
+        </figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Checklist</span>
+      <h2 class="h1">즉시 적용 가능한 보이스피싱 예방법</h2>
+      <ul class="checklist" aria-label="체크리스트">
+        <li class="do"><span class="check" aria-hidden="true"></span><div>출처가 불분명한 문자·메시지 <b>절대 링크 클릭 금지</b></div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div><b>앱은 스토어에서 직접 설치</b>하고, 낯선 APK는 거절</div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div>신상정보·계좌·인증번호 요구는 <b>무조건 거절</b></div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div>모르는 전화는 <b>받지 않기</b>, 받았다면 <b>끊고</b> 공식번호로 다시 전화</div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div><b>금융/기관 홈페이지</b>를 직접 주소창에 입력해 접속</div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div>소액결제·환불 유도는 <b>전형적 수법</b>으로 인지</div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div>공인·간편인증 비밀번호 <b>정기 변경</b>, 타인 공유 금지</div></li>
+        <li class="do"><span class="check" aria-hidden="true"></span><div>의심 상황에선 <b>금전 거래 중단</b> 후 가족/은행에 즉시 확인</div></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="badge">10-Minute Plan</span>
+      <h2 class="h1">의심 전화가 올 때, 박순자표 10분 대응법</h2>
+      <div class="action-grid">
+        <div class="card">
+          <h3><span class="num">1</span>끊고 재확인</h3>
+          <p>전화/문자 즉시 종료 → <b>기관 공식번호</b>를 직접 검색하거나 카드/명세서의 번호로 재통화.</p>
+        </div>
+        <div class="card">
+          <h3><span class="num">2</span>링크·앱 금지</h3>
+          <p>상대가 보낸 링크/앱은 설치하지 않음. 이미 눌렀다면 즉시 <b>비행기모드</b> 후 가족에게 알림.</p>
+        </div>
+        <div class="card">
+          <h3><span class="num">3</span>계좌 보호</h3>
+          <p>인터넷뱅킹 임시중지 → <b>비밀번호·OTP 재발급</b> 요청. 자동이체·소액결제 한도 확인.</p>
+        </div>
+        <div class="card">
+          <h3><span class="num">4</span>신고·차단</h3>
+          <p class="hotline">
+            <span class="tag">경찰 112</span>
+            <span class="tag">금융감독원 1332</span>
+            <span class="tag">KISA 118</span>
+          </p>
+          <p>통화기록·문자·이체내역을 보관하고, 스팸번호로 차단.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Family Protocol</span>
+      <h2 class="h1">가족 “세 문장 약속” </h2>
+      <ol class="ul">
+        <li>모르는 번호는 받지 않고 <b>손주/자녀에게 먼저 카톡</b> 남긴다.</li>
+        <li>돈·환급·앱 설치 요구는 <b>무조건 가족에게 공유</b> 후 결정한다.</li>
+        <li>의심 시 “<b>지금은 통화 못합니다</b>”라고 말하고 끊는다.</li>
+      </ol>
+    </section>
+
+  </main>
+  <footer class="container footer" role="contentinfo">
+    <p>© 2025 Info-Inclusion · 접근성 우선 디자인</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

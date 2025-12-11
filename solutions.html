@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보이스피싱 대응·대처 가이드</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .steps{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .step{background:#0b1326;border:1px solid var(--ring);border-radius:14px;padding:16px}
+    .step h3{margin:0 0 8px}
+    .num{display:inline-block;width:28px;height:28px;border-radius:50%;border:1px solid var(--ring);
+      text-align:center;line-height:28px;margin-right:6px;font-weight:800}
+    .do{border-left:4px solid var(--ok)}
+    .warn{border-left:4px solid var(--bad)}
+    .playbook{display:grid;gap:14px;grid-template-columns:1fr 1fr 1fr}
+    .card .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+    .callout{background:linear-gradient(180deg,#0b1b35,#0a1426);border:1px solid #2b476f;border-radius:14px;padding:14px}
+    .two{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .hotline .tag{background:#0c1e3a}
+    .checkgrid{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+    .checkitem{display:flex;gap:8px;align-items:flex-start;background:#0a1328;border:1px solid var(--ring);border-radius:12px;padding:10px}
+    .check{flex:0 0 20px;height:20px;border-radius:6px;border:1px solid #2d3f66;display:inline-flex;align-items:center;justify-content:center}
+    .check:after{content:"✓"}
+    .print{margin-top:12px}
+    @media (max-width:1000px){
+      .steps,.playbook,.two,.checkgrid{grid-template-columns:1fr}
+    }
+    @media print{
+      .header,.footer{display:none}
+      body{background:#fff;color:#000}
+      .card{box-shadow:none;border-color:#999}
+      a{color:#000}
+    }
+  </style>
+</head>
+<body data-page="solutions">
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <strong class="brand">Info-Inclusion</strong>
+      <a href="index.html">페르소나&스토리</a>
+      <a href="challenges.html">노래</a>
+      <a href="barriers.html">보이스피싱 예방</a>
+      <a href="solutions.html">대응·대처</a>
+      <a href="resources.html">네컷 만화</a>
+      <a href="participate.html">제작 의도 & 사용법</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
+    <section class="card">
+      <span class="badge">Response Guide</span>
+      <h1 class="h1">보이스피싱, 이렇게 대응하세요</h1>
+      <p class="lead">
+        3페이지의 “예방 체크리스트”를 실행하다가도 의심 전화·문자를 받는 순간은 올 수 있어요.
+        아래는 <strong>박순자(72)</strong> 페르소나의 사용 맥락을 반영한 <b>즉각 대응 → 피해 차단 → 복구 → 재발 방지</b> 단계별 가이드입니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="badge">Step 1</span>
+      <h2 class="h1">즉각 대응 (전화·문자 수신 직후 1분)</h2>
+      <div class="steps">
+        <div class="step do">
+          <h3><span class="num">1</span>끊고 재확인</h3>
+          <ul class="ul">
+            <li>전화를 즉시 종료하고, <b>기관 공식번호</b>로 직접 다시 전화합니다.</li>
+            <li>문자는 <b>링크 미클릭</b> 상태로 보관합니다.</li>
+          </ul>
+        </div>
+        <div class="step warn">
+          <h3><span class="num">2</span>링크·앱 금지</h3>
+          <ul class="ul">
+            <li>상대가 보낸 앱 설치·원격 제어 요청은 <b>즉시 거부</b>.</li>
+            <li>이미 눌렀다면 <b>비행기 모드</b>로 전환 후 가족에게 알림.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two" style="margin-top:14px">
+        <div class="callout">
+          <h3>바로 말할 문장 (스크립트)</h3>
+          <p class="mono">“지금은 통화가 어렵습니다. <b>공식번호로 다시 확인</b> 후 연락드리겠습니다.”</p>
+          <p class="mono">“링크는 열지 않습니다. <b>우편 또는 방문</b>으로 안내해 주세요.”</p>
+        </div>
+        <div class="callout">
+          <h3>가족 호출 규칙 (박순자 家)</h3>
+          <ul class="ul">
+            <li>손주에게 <b>카톡 ‘의심전화’</b> 템플릿 전송</li>
+            <li>자녀에게는 통화녹음 파일 공유(가능한 경우)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Step 2</span>
+      <h2 class="h1">피해 차단 (의심 클릭/이체 시도 후 10분)</h2>
+      <div class="playbook">
+        <div class="step do">
+          <h3><span class="num">1</span>계정·계좌 보호</h3>
+          <ul class="ul">
+            <li>인터넷뱅킹·간편결제 <b>로그아웃 및 임시중지</b></li>
+            <li>비밀번호·OTP <b>즉시 변경/재발급</b></li>
+            <li>휴대폰 <b>유심 잠금(PIN)</b> 활성화</li>
+          </ul>
+        </div>
+        <div class="step do">
+          <h3><span class="num">2</span>결제 한도 점검</h3>
+          <ul class="ul">
+            <li>소액결제/자동이체 <b>한도 0원</b>으로 임시 설정</li>
+            <li>해외결제·비밀번호 없이 결제 옵션 <b>OFF</b></li>
+          </ul>
+        </div>
+        <div class="step warn">
+          <h3><span class="num">3</span>신고·차단</h3>
+          <p class="hotline">
+            <span class="tag">경찰 112</span>
+            <span class="tag">금감원 1332</span>
+            <span class="tag">KISA 118</span>
+          </p>
+          <ul class="ul">
+            <li>통화기록·문자·계좌이체 내역 <b>증빙 보관</b></li>
+            <li>발신번호/스미싱 URL <b>스팸 차단</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Step 3</span>
+      <h2 class="h1">기기·앱 정리 (원격제어/악성앱 의심 시)</h2>
+      <div class="two">
+        <div class="step">
+          <h3>안드로이드</h3>
+          <ol class="ul">
+            <li><b>설정 → 보안 → 디바이스 관리자 앱</b>에서 낯선 항목 해제</li>
+            <li><b>설정 → 앱</b>에서 최근 설치/권한 과다 앱 삭제</li>
+            <li>크롬: <b>설정 → 사이트 설정 → 알림</b>에서 허용 사이트 정리</li>
+            <li>필요 시 <b>안전모드</b> 부팅 후 삭제</li>
+          </ol>
+        </div>
+        <div class="step">
+          <h3>iOS</h3>
+          <ol class="ul">
+            <li><b>설정 → 일반 → VPN/관리 프로필</b>에서 미확인 프로필 삭제</li>
+            <li><b>설정 → Safari → 고급 → 웹사이트 데이터</b> 지우기</li>
+            <li>알 수 없는 앱·구독 확인 후 삭제</li>
+          </ol>
+        </div>
+      </div>
+      <p class="note">삭제 전 스크린샷을 남겨두면 신고·복구에 도움이 됩니다.</p>
+    </section>
+
+    <section class="card">
+      <span class="badge">Step 4</span>
+      <h2 class="h1">금융·신분 복구 절차</h2>
+      <div class="steps">
+        <div class="step do">
+          <h3><span class="num">1</span>계좌 지급정지</h3>
+          <p>이체가 발생했거나 시도되었으면 즉시 거래은행 고객센터에 <b>사고등록/지급정지</b> 요청.</p>
+        </div>
+        <div class="step do">
+          <h3><span class="num">2</span>비밀번호 전면 교체</h3>
+          <ul class="ul">
+            <li>은행·간편결제·이메일·SNS <b>서로 다른</b> 새 비밀번호</li>
+            <li>2단계 인증(2FA) 활성화</li>
+          </ul>
+        </div>
+        <div class="step do">
+          <h3><span class="num">3</span>통신사 피해구제</h3>
+          <p>스미싱 문자 과금·소액결제 피해 시 통신사 고객센터에 <b>소액결제 분쟁</b> 접수.</p>
+        </div>
+        <div class="step do">
+          <h3><span class="num">4</span>사기계좌 신고</h3>
+          <p>수취계좌·번호를 확보했다면 112/1332에 <b>피해신고</b> 및 <b>계좌지급정지 요청</b>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">Step 5</span>
+      <h2 class="h1">재발 방지 점검표 (프린트 권장)</h2>
+      <div class="checkgrid">
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>휴대폰 <b>유심·잠금 비밀번호</b> 설정 완료</div></div>
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>소액결제·해외결제 <b>한도 0</b> 또는 비활성화</div></div>
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>은행/간편결제 <b>2단계 인증</b> 활성화</div></div>
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>가족 <b>비상연락망</b> 저장 및 단축번호 등록</div></div>
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>브라우저 알림/권한 <b>정기 점검</b></div></div>
+        <div class="checkitem"><span class="check" aria-hidden="true"></span><div>“의심 전화 스크립트” 냉장고/현관 <b>부착</b></div></div>
+      </div>
+      <div class="print">
+        <p class="note">인쇄 팁: 이 페이지는 <b>인쇄 스타일</b>이 포함돼 A4 2~3쪽으로 깔끔히 출력됩니다. (브라우저에서 Ctrl/Cmd+P)</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="badge">For Persona</span>
+      <h2 class="h1">박순자님 맞춤 1분 요약</h2>
+      <ol class="ul">
+        <li><b>모르는 전화 끊고</b> — 병원/건보는 <b>직접 번호로 재통화</b>.</li>
+        <li>링크·앱은 <b>절대 금지</b> — 이미 눌렀다면 <b>비행기 모드</b> 후 손주에게 연락.</li>
+        <li>은행 앱에서 <b>소액결제·자동이체 한도 0원</b> 확인.</li>
+        <li><b>112/1332/118</b>에 신고하고 증빙(문자·통화기록) 보관.</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="container footer" role="contentinfo">
+    <p>© 2025 Info-Inclusion · 접근성 우선 디자인</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

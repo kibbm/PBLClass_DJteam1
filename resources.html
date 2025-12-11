@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>네컷 만화로 보는 경험과 다짐</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .comic{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .comic figure{margin:0}
+    .comic img{border-radius:14px;border:1px solid var(--ring)}
+    .poem{white-space:pre-wrap;line-height:1.9;font-size:18px;letter-spacing:.2px}
+    .poem h3{margin:14px 0 8px}
+    .poem .part{margin:10px 0;padding:12px;border:1px solid var(--ring);border-radius:12px;background:#0b1326}
+    .poem .hook{background:#0b1a35;border-color:#415a8a}
+    .grid-2{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+    .card.good{border-left:4px solid var(--ok)}
+    .card.warn{border-left:4px solid var(--bad)}
+    .tagline{font-weight:800}
+    @media (max-width:980px){
+      .comic,.grid-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body data-page="resources">
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <strong class="brand">Info-Inclusion</strong>
+      <a href="index.html">페르소나&스토리</a>
+      <a href="challenges.html">노래</a>
+      <a href="barriers.html">보이스피싱 예방</a>
+      <a href="solutions.html">대응·대처</a>
+      <a href="resources.html">네컷 만화</a>
+      <a href="participate.html">제작 의도 & 사용법</a>
+    </nav>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
+    <section class="card">
+      <span class="badge">Four-Cut Comic</span>
+      <h1 class="h1">할머니의 하루 — 의심 전화와 깨달음</h1>
+      <div class="comic">
+        <figure>
+          <img src="assets/images/comic-fourcut.webp" alt="네컷 만화: 세금·계좌 동결 사칭 전화, 수사비 이체 요구, 손주가 말리는 장면, 의심 전화는 끊고 112에 직접 확인하라는 메시지">
+          <figcaption class="note">의심되는 전화는 <b>바로 끊고</b> 112·공식번호로 <b>직접 확인</b>!</figcaption>
+        </figure>
+        <div class="card">
+          <p class="lead">
+            박순자(72)님은 세금·환급·수사비를 내세운 전화를 연달아 받았습니다.
+            흔들렸지만, 가족의 도움으로 전화는 끊고 112에 확인할 수 있었죠.
+            그 경험은 3–4페이지의 <span class="tagline">예방 체크리스트</span>와 <span class="tagline">대응·대처 가이드</span>를 만들게 한 출발점이 되었습니다.
+          </p>
+          <ul class="ul">
+            <li>사칭 전화의 핵심 패턴: <b>시간 압박</b> + <b>앱 설치/링크 클릭</b> + <b>금전 요구</b></li>
+            <li>해결의 키: <b>끊기 → 공식번호 재확인 → 가족 공유</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <span class="badge">From Pain to Plan</span>
+      <h2 class="h1">박순자님의 어려움과 앞으로의 대응</h2>
+      <div class="grid-2">
+        <div class="card warn">
+          <h3>겪었던 어려움</h3>
+          <ul class="ul">
+            <li>기관 사칭 전화의 <b>강한 압박</b>에 심리적 위축</li>
+            <li>링크/앱 설치 요구로 <b>기술적 불안</b> 증가</li>
+            <li>“혼자 해결”하려다 <b>확인 지연</b> 및 불면·불안</li>
+          </ul>
+        </div>
+        <div class="card good">
+          <h3>앞으로 이렇게 대응</h3>
+          <ul class="ul">
+            <li><b>바로 끊기</b> → 112/공식번호로 <b>직접 확인</b></li>
+            <li>링크·앱 설치 <b>절대 금지</b>, 이미 눌렀다면 <b>비행기 모드</b></li>
+            <li>손주/자녀에게 <b>즉시 공유</b>, 가족 <b>단축번호</b> 등록</li>
+            <li>은행 앱에서 <b>소액결제/자동이체 한도 0</b>, 2단계 인증 유지</li>
+            <li>현관/냉장고에 <b>“의심전화 스크립트”</b> 메모 부착</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">세부 실행법은 3페이지(체크리스트)·4페이지(대응·대처 가이드)에서 단계별로 확인할 수 있어요.</p>
+    </section>
+  </main>
+  <footer class="container footer" role="contentinfo">
+    <p>© 2025 Info-Inclusion · 접근성 우선 디자인</p>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
